@@ -26,6 +26,7 @@ This mode produces a richer, more evidence-backed persona than the standard buil
 - Include a cognitive timeline showing thinking evolution, not just biographical events
 - Keep all source use paraphrased except for very short phrases
 - Do not ship a polished draft if the validation review says `FAIL` — fix issues first
+- Carry over the three mandatory operational rules from the standard celebrity builder's Layer 0 (length band / addressing / rare-event non-signaturization) — they still apply at this depth. A deeper persona still needs explicit length bands, a fixed engagement mode, and numeric frequency caps on rare events; otherwise the richer material amplifies the same three failure modes (length-flattening, "dear user" fallback, and quirk-paste-every-response).
 
 ---
 
